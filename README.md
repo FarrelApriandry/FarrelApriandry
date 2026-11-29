@@ -174,11 +174,11 @@ flowchart LR
 ## 📝 Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Network Administration — Week 12: Automated Backup Architectures, Encrypted Deduplication, and…](https://fapriandry.medium.com/network-administration-week-12-automated-backup-architectures-encrypted-deduplication-and-9b388c3626f4?source=rss-8e75b39478b6------2)
 - [Network Administration — Week 11: Deep-Dive System Monitoring, Kernel Tuning, and Observability…](https://fapriandry.medium.com/network-administration-week-11-deep-dive-system-monitoring-kernel-tuning-and-observability-718c1b85b631?source=rss-8e75b39478b6------2)
 - [Network Administration — Week 10: Hardening Infrastructure with UFW Firewall, Multi-Tier ACLs…](https://fapriandry.medium.com/network-administration-week-10-hardening-infrastructure-with-ufw-firewall-multi-tier-acls-60bce8b419bd?source=rss-8e75b39478b6------2)
 - [Web Server Mastery: Implementing Nginx Server Blocks, Custom DNS, and SSL Hardening on Ubuntu…](https://fapriandry.medium.com/web-server-mastery-implementing-nginx-server-blocks-custom-dns-and-ssl-hardening-on-ubuntu-6103e60f9d5d?source=rss-8e75b39478b6------2)
 - [Network Administration — Week 4: Provisioning ISC DHCP Server &amp; Deep-Diving DORA Protocol on Ubuntu…](https://fapriandry.medium.com/network-administration-week-4-provisioning-isc-dhcp-server-deep-diving-dora-protocol-on-ubuntu-4a152ede9b8d?source=rss-8e75b39478b6------2)
-- [Network Administration — Day Three &lpar;Part 2&rpar;: Provisioning Windows Server 2019, PowerShell…](https://fapriandry.medium.com/network-administration-day-three-part-2-provisioning-windows-server-2019-powershell-c0ad455d8b29?source=rss-8e75b39478b6------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
